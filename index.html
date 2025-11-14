@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Namma Kudla - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Namma Kudla</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="destination.html">Destinations</a>
+        <a href="guide.html">Guides</a>
+    </nav>
+</header>
+<input type="text" placeholder="Enter the place name" id="s" onChange="find()" >  <button onClick="find()" >Search</button>
+<section class="banner">
+    <h1>Welcome to Namma Kudla</h1>
+    <p>Explore Kudla’s culture, beaches, food & hidden gems.</p>
+    <div id="mainbanner"></div>
+</section>
+
+<section class="featured">
+    <h2>Featured Posts</h2>
+    <div id="featured-posts"></div>
+</section>
+
+<section class="newsletter">
+    <h3>Subscribe for Updates</h3>
+    <input type="email" id="email" placeholder="Enter Email">
+    <button onClick="mesg()">Subscribe</button>
+</section>
+
+<footer>
+    <p>© 2025 Namma Kudla - Travel Blog</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

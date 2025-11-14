@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background: #008cff;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+#mainbanner {
+    width: 10rem;
+    height: 10rem;  
+    
+     margin-left: 45%;
+}
+nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.banner {
+   
+    height: 250px;
+    
+    color: rgb(135, 54, 0);
+    text-align: center;
+    padding-top: 80px;
+    background-size:contain;
+    
+   
+}
+
+section {
+    padding: 20px;
+}
+
+.featured div, #blog-container div, #destination-list div, #guide-section div {
+    background: #f4f4f4;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    
+}
+img{
+    border-radius: 2rem;
+}
+
+footer {
+    text-align: center;
+    background: #222;
+    color: #fff;
+    padding: 15px;
+    margin-top: 30px;
+}
+#s{
+    margin-top: 2rem;
+  margin-left: 5rem;
+  width: 25%;
+  border-radius: 2rem;
+  text-align: center;
+}
+button{
+    border-radius: 2rem;
+}
